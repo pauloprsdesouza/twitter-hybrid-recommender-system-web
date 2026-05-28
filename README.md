@@ -1,29 +1,34 @@
 # Twitter Hybrid Recommender System Web
 
-Frontend client for experiments with a hybrid recommender system for Twitter-like data.
+[![License](https://img.shields.io/github/license/pauloprsdesouza/twitter-hybrid-recommender-system-web)](./LICENSE)
+[![Last Commit](https://img.shields.io/github/last-commit/pauloprsdesouza/twitter-hybrid-recommender-system-web)](https://github.com/pauloprsdesouza/twitter-hybrid-recommender-system-web/commits)
+[![Top Language](https://img.shields.io/github/languages/top/pauloprsdesouza/twitter-hybrid-recommender-system-web)](https://github.com/pauloprsdesouza/twitter-hybrid-recommender-system-web)
 
-## What this repository contains
-- Vue-based web interface
-- Build/dev configuration for local development
-- Client-side flows for recommendation interaction
+## Overview
+Web client for a hybrid Twitter recommender system.
 
-## Tech stack
+## Tech Stack
 - Vue
-- JavaScript
-- npm
+- Node.js / npm ecosystem
 
-## Project structure
-- `src/` - application source code
-- `config/` and `build/` - build and environment configuration
-- `static/` - static assets
+## Repository Structure
+- `src/` - main source code
+- `static/` - static assets and resources
+- `config/` - environment/build configuration
+- `build/` - build pipeline and scripts
 
-## Getting started
+## Quick Start
 ```bash
 npm install
-npm run dev
+npm start
 ```
 
-## Production build
-```bash
-npm run build
-```
+## Validation
+- Run local build and tests where available.
+- Validate main workflows/endpoints before opening pull requests.
+
+## Contributing
+See `CONTRIBUTING.md` for contribution and PR guidelines.
+
+## Status
+Actively maintained by Paulo Roberto de Souza.
